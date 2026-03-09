@@ -1,0 +1,30 @@
+<div>
+    <a href="/" {% if request.path == '/' %} style='color: red;' {% endif %}>Asosiy sahifa</a>
+    <a href="/profile/" {% if request.path == '/profile/' %} style='color: red;' {% endif %}>Profile</a>
+    <a href="/contacts/" {% if request.path == '/contacts/' %} style='color: red;' {% endif %}>Kontaktlar</a>
+</div>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-color: black;
+        color: white
+    }
+
+    div {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: black;
+    padding: 30px 0;
+    }
+    div > a {
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size" 24px;
+    color: white;
+    }
+</style>
